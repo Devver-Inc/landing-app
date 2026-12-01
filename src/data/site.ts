@@ -129,7 +129,7 @@ export type TerminalSpan = {
 export type TerminalLine = string | readonly TerminalSpan[];
 
 export const DEPLOY_OUTPUT: readonly TerminalLine[] = [
-	[{ text: "$ ", tone: "dim" }, { text: "devver deploy" }],
+	[{ text: "$ ", tone: "accent" }, { text: "devver deploy" }],
 	"",
 	"  Deployment Summary:",
 	"    Repository: boutique",

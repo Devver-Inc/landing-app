@@ -11,12 +11,12 @@ const { command } = Astro.props;
   class="flex items-center justify-between gap-4 rounded-md border border-border bg-card px-3 py-2"
 >
   <code class="min-w-0 overflow-x-auto whitespace-nowrap">
-    <span aria-hidden="true" class="text-muted-foreground select-none">$ </span>{command}
+    <span aria-hidden="true" class="text-primary select-none">$ </span>{command}
   </code>
   <button
     type="button"
     data-command={command}
-    class="shrink-0 cursor-pointer text-muted-foreground uppercase hover:text-foreground"
+    class="shrink-0 cursor-pointer text-muted-foreground uppercase hover:text-primary"
   >
     Copy
   </button>

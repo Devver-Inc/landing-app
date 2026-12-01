@@ -9,7 +9,7 @@ const { head = false } = Astro.props;
 <span
   aria-hidden="true"
   class:list={[
-    "absolute top-[0.55em] -left-6 size-[7px] rounded-full sm:-left-10",
-    head ? "bg-primary" : "bg-muted-foreground",
+    "absolute top-[0.55em] -left-6 size-[7px] rounded-full bg-primary sm:-left-10",
+    head && "ring-4 ring-primary/25",
   ]}
 ></span>
