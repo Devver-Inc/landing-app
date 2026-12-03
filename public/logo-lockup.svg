@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 825 192">
   <title>Devver</title>
-  <path fill="#F5FF00" fill-rule="evenodd" d="M0,0 L32,0 L56,32 L32,32 L32,160 L56,160 L32,192 L0,192 Z"/>
-  <path fill="#F5FF00" fill-rule="evenodd" d="M48,0 L90,0 L162,96 L90,192 L48,192 L120,96 Z"/>
-  <path fill="#F5FF00" fill-rule="evenodd" d="M114,0 L156,0 L228,96 L156,192 L114,192 L186,96 Z"/>
+  <path fill="#1EC7AD" fill-rule="evenodd" d="M0,0 L32,0 L56,32 L32,32 L32,160 L56,160 L32,192 L0,192 Z"/>
+  <path fill="#1EC7AD" fill-rule="evenodd" d="M48,0 L90,0 L162,96 L90,192 L48,192 L120,96 Z"/>
+  <path fill="#1EC7AD" fill-rule="evenodd" d="M114,0 L156,0 L228,96 L156,192 L114,192 L186,96 Z"/>
   <path fill="#F0F0F0" fill-rule="evenodd" d="M264,38.5 L327.25,38.5 L345.65,56.9 L345.65,135.1 L327.25,153.5 L264,153.5 Z M287,59.2 L315.75,59.2 L322.65,66.1 L322.65,125.9 L315.75,132.8 L287,132.8 Z"/>
   <path fill="#F0F0F0" fill-rule="evenodd" d="M360.6,38.5 L434.2,38.5 L434.2,59.2 L383.6,59.2 L383.6,85.65 L427.3,85.65 L427.3,106.35 L383.6,106.35 L383.6,132.8 L434.2,132.8 L434.2,153.5 L360.6,153.5 Z"/>
   <path fill="#F0F0F0" fill-rule="evenodd" d="M449.15,38.5 L475.6,38.5 L475.6,84.5 L492.85,124.29 L510.1,84.5 L510.1,38.5 L536.55,38.5 L536.55,84.5 L506.65,153.5 L479.05,153.5 L449.15,84.5 Z"/>

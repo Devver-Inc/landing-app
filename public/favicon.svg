@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <title>Devver</title>
   <rect width="256" height="256" fill="#111111"/>
-  <path fill="#F5FF00" fill-rule="evenodd" d="M14,32 L46,32 L70,64 L46,64 L46,192 L70,192 L46,224 L14,224 Z"/>
-  <path fill="#F5FF00" fill-rule="evenodd" d="M62,32 L104,32 L176,128 L104,224 L62,224 L134,128 Z"/>
-  <path fill="#F5FF00" fill-rule="evenodd" d="M128,32 L170,32 L242,128 L170,224 L128,224 L200,128 Z"/>
+  <path fill="#1EC7AD" fill-rule="evenodd" d="M14,32 L46,32 L70,64 L46,64 L46,192 L70,192 L46,224 L14,224 Z"/>
+  <path fill="#1EC7AD" fill-rule="evenodd" d="M62,32 L104,32 L176,128 L104,224 L62,224 L134,128 Z"/>
+  <path fill="#1EC7AD" fill-rule="evenodd" d="M128,32 L170,32 L242,128 L170,224 L128,224 L200,128 Z"/>
 </svg>

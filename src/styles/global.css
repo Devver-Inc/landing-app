@@ -2,7 +2,7 @@
 @import "@fontsource-variable/jetbrains-mono/wght.css";
 
 :root {
-  /* Palette Devver — gris neutres, un seul jaune d'accent. */
+  /* Palette Devver — gris neutres, un seul vert d'accent. */
   --ink: #151516;
   --graphite: #1c1c1e;
   --slate: #252527;
@@ -10,7 +10,7 @@
   --ash: #8e8e95;
   --mist: #c6c6ca;
   --snow: #f5f5f6;
-  --signal: #ffff00;
+  --signal: #1ec7ad;
   --red: #ff3240;
 
   --background: var(--ink);
